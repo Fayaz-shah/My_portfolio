@@ -144,7 +144,7 @@ const Portfolio = () => {
     },
     {
       title: "Canva Craft",
-      desc: "A web-based design tool using Next.js and Fabric.js — upload, edit, and export images with filters, layers, and undo/redo features.",
+      desc: "A web-based design tool using Next.js and Fabric.js, upload, edit, and export images with filters, layers, and undo/redo features.",
       tech: ["Next.js", "Fabric.js", "Tailwind", "React"],
       gradient: "from-cyan-600 via-blue-600 to-indigo-600",
       icon: Sparkles,
@@ -152,26 +152,11 @@ const Portfolio = () => {
     },
     {
       title: "Real-Time Cloud Dashboard",
-      desc: "Built for Wanclouds Inc. — scalable, multi-tenant cloud management system with secure APIs and optimized React frontend.",
+      desc: "Built for Wanclouds Inc. scalable, multi-tenant cloud management system with secure APIs and optimized React frontend.",
       tech: ["React", "Next.js", "Nest.js", "AWS"],
       gradient: "from-emerald-600 via-green-600 to-teal-600",
       icon: Rocket,
       stats: { uptime: "99.9%", latency: "<70ms" },
-    },
-  ];
-
-  const experiences = [
-    {
-      role: "Senior Full Stack Developer",
-      company: "Wanclouds Inc. (Santa Clara, CA)",
-      year: "2020 - Present",
-      color: "violet",
-    },
-    {
-      role: "Web & Android Developer",
-      company: "Experts Vision, Islamabad",
-      year: "2019 - 2020",
-      color: "cyan",
     },
   ];
 
@@ -304,10 +289,10 @@ const Portfolio = () => {
             About Me
           </h2>
           <p className="text-lg md:text-xl text-gray-400 leading-relaxed max-w-4xl mx-auto">
-            I’m a dedicated developer driven by curiosity — how technology can
+            I’m a dedicated developer driven by curiosity how technology can
             connect people and make life easier. With 6+ years of hands-on
             experience, I build software that feels effortless, powerful, and
-            human. My work blends logic, design, and empathy — ensuring every
+            human. My work blends logic, design, and empathy, ensuring every
             product not only functions perfectly but feels intuitive and alive.
           </p>
           <p className="text-lg md:text-xl text-gray-400 leading-relaxed mt-6 max-w-4xl mx-auto">
@@ -427,7 +412,7 @@ const Portfolio = () => {
               Professional Journey
             </h2>
             <p className="text-lg text-gray-400 max-w-3xl mx-auto">
-              A timeline of growth, innovation, and purpose — building digital
+              A timeline of growth, innovation, and purpose, building digital
               products that connect technology with people.
             </p>
           </div>
@@ -441,7 +426,7 @@ const Portfolio = () => {
                   Senior Full Stack Developer
                 </h3>
                 <div className="flex flex-wrap items-center justify-between mb-4 text-sm text-gray-500">
-                  <span>Wanclouds Inc. — Santa Clara, CA (Remote)</span>
+                  <span>Wanclouds Inc. ~ Santa Clara, CA (Remote)</span>
                   <span>Sep 2020 – Present</span>
                 </div>
 
@@ -454,7 +439,7 @@ const Portfolio = () => {
                   </li>
                   <li>
                     Revamped frontend architecture with React Hooks, Zustand,
-                    and Tailwind CSS — boosting UI responsiveness by{" "}
+                    and Tailwind CSS, boosting UI responsiveness by{" "}
                     <strong>20%</strong>.
                   </li>
                   <li>
@@ -491,7 +476,7 @@ const Portfolio = () => {
                   Web & Android Developer
                 </h3>
                 <div className="flex flex-wrap items-center justify-between mb-4 text-sm text-gray-500">
-                  <span>Experts Vision — Islamabad, Pakistan</span>
+                  <span>Experts Vision ~ Islamabad, Pakistan</span>
                   <span>Oct 2019 – Jun 2020</span>
                 </div>
 
@@ -542,7 +527,7 @@ const Portfolio = () => {
             I’m always excited to connect with fellow developers, potential
             collaborators, or anyone passionate about technology. Whether you
             have a project in mind, want to chat about the latest in tech, or
-            just say hello — drop me a line!
+            just say hello, drop me a line!
           </p>
           <a
             href="mailto:fayyazshah6193@gmail.com"
@@ -554,7 +539,7 @@ const Portfolio = () => {
       </section>
 
       <footer className="py-12 text-center text-gray-500 text-sm">
-        © {new Date().getFullYear()} Fayyaz Shah — Crafted with ❤️ and Next
+        © {new Date().getFullYear()} Fayyaz Shah
       </footer>
     </div>
   );
